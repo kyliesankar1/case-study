@@ -1,0 +1,301 @@
+customer_id,name,phone,email,city,customer_since
+1,Jessica Bouchard,(401) 959-5506,jessica.bouchard@yahoo.com,Woonsocket,2015-12-04
+2,Joshua Young,(401) 289-7912,joshua.young@yahoo.com,Smithfield,2014-04-08
+3,Laura Martinez,(401) 774-4257,laura.martinez@gmail.com,Woonsocket,2021-07-08
+4,Sharon Garcia,(401) 206-3615,sharon.garcia@gmail.com,Woonsocket,2018-05-05
+5,Richard Hernandez,(401) 304-2519,richard.hernandez@gmail.com,Providence,2018-06-20
+6,Margaret Scott,(401) 947-8527,margaret.scott@gmail.com,Woonsocket,2019-02-18
+7,Sandra Baker,(401) 833-6925,sandra.baker@gmail.com,Smithfield,2014-01-22
+8,Lisa King,(401) 281-4814,lisa.king@gmail.com,Woonsocket,2019-05-15
+9,Jessica Baker,(401) 366-7065,jessica.baker@gmail.com,Providence,2023-05-23
+10,Ryan Lee,(401) 273-3803,ryan.lee@gmail.com,Smithfield,2016-03-15
+11,Carol Esposito,(401) 904-4598,carol.esposito@gmail.com,Smithfield,2013-04-27
+12,Patricia Scott,(401) 610-5386,patricia.scott@yahoo.com,Providence,2022-12-11
+13,Richard Rodriguez,(401) 605-8517,richard.rodriguez@yahoo.com,Providence,2015-04-24
+14,Paul Jackson,(401) 964-8019,paul.jackson@gmail.com,Woonsocket,2019-06-08
+15,Susan Moore,(401) 293-1771,susan.moore@gmail.com,Providence,2015-11-06
+16,Amanda Lee,(401) 810-2040,amanda.lee@gmail.com,Providence,2022-08-17
+17,Margaret Harris,(401) 896-2876,margaret.harris@gmail.com,Woonsocket,2021-05-25
+18,George O'Brien,(401) 500-8123,george.obrien@yahoo.com,Woonsocket,2013-12-24
+19,Margaret Moore,(401) 382-9317,margaret.moore@gmail.com,N. Smithfield,2023-05-27
+20,Jessica Moore,(401) 403-3504,jessica.moore@gmail.com,Smithfield,2015-09-25
+21,Ryan Taylor,(401) 813-6310,ryan.taylor@gmail.com,Woonsocket,2014-06-27
+22,Edward Sullivan,(401) 259-4946,edward.sullivan@gmail.com,Woonsocket,2014-02-24
+23,Donald Green,(401) 978-9727,donald.green@gmail.com,Woonsocket,2015-11-16
+24,Christine Harris,(401) 471-9645,christine.harris@gmail.com,Woonsocket,2019-04-18
+25,Melissa Allen,(401) 405-6107,melissa.allen@gmail.com,N. Smithfield,2023-11-12
+26,Sharon Campbell,(401) 662-2982,sharon.campbell@yahoo.com,Smithfield,2014-06-01
+27,Andrew Harris,(401) 802-4608,andrew.harris@yahoo.com,Woonsocket,2023-01-08
+28,Linda Campbell,(401) 538-2160,linda.campbell@gmail.com,Woonsocket,2017-11-16
+29,Richard Jackson,(401) 940-8744,richard.jackson@yahoo.com,Woonsocket,2020-07-07
+30,Barbara Correia,(401) 641-6804,barbara.correia@gmail.com,Smithfield,2020-12-02
+31,Joshua Rodriguez,(401) 300-1993,joshua.rodriguez@gmail.com,Smithfield,2018-02-08
+32,Nancy Gagnon,(401) 659-3296,nancy.gagnon@gmail.com,Smithfield,2017-08-08
+33,Jason Santos,(401) 763-2604,jason.santos@yahoo.com,Providence,2021-01-03
+34,Ryan Hernandez,(401) 370-7658,ryan.hernandez@gmail.com,Woonsocket,2016-07-02
+35,Karen Callahan,(401) 599-5345,karen.callahan@gmail.com,Woonsocket,2020-05-14
+36,Cynthia Allen,(401) 877-8973,cynthia.allen@yahoo.com,Smithfield,2017-04-02
+37,Andrew Young,(401) 262-6138,andrew.young@yahoo.com,Smithfield,2022-08-17
+38,Laura Adams,(401) 361-1931,laura.adams@gmail.com,Smithfield,2014-03-03
+39,Deborah Santos,(401) 440-7615,deborah.santos@yahoo.com,N. Smithfield,2022-04-19
+40,Deborah Costa,(401) 283-7868,deborah.costa@gmail.com,Smithfield,2022-09-11
+41,Ryan Marchetti,(401) 885-6147,ryan.marchetti@yahoo.com,Woonsocket,2019-03-22
+42,George Sullivan,(401) 523-2188,george.sullivan@yahoo.com,Providence,2022-10-04
+43,Linda Jackson,(401) 718-5345,linda.jackson@yahoo.com,Woonsocket,2018-02-08
+44,Daniel Conti,(401) 648-9900,daniel.conti@gmail.com,Woonsocket,2022-11-17
+45,Maria Lewis,(401) 506-2697,maria.lewis@gmail.com,Smithfield,2015-05-04
+46,Sharon Correia,(401) 766-3546,sharon.correia@yahoo.com,N. Smithfield,2022-04-23
+47,Christopher DiMaggio,(401) 849-5325,christopher.dimaggio@gmail.com,N. Smithfield,2017-01-03
+48,Jessica Davis,(401) 245-1058,jessica.davis@gmail.com,Woonsocket,2015-11-09
+49,Karen Young,(401) 764-8007,karen.young@gmail.com,Providence,2014-02-23
+50,Jeffrey Lavoie,(401) 236-7049,jeffrey.lavoie@gmail.com,Smithfield,2015-07-05
+51,Patricia Sullivan,(401) 240-6862,patricia.sullivan@yahoo.com,Providence,2016-11-04
+52,Dorothy King,(401) 616-3532,dorothy.king@gmail.com,Smithfield,2016-03-26
+53,Edward Belanger,(401) 225-3938,edward.belanger@gmail.com,Providence,2018-07-26
+54,Shirley Nelson,(401) 454-5371,shirley.nelson@yahoo.com,N. Smithfield,2014-07-28
+55,Patricia Adams,(401) 427-4269,patricia.adams@gmail.com,Providence,2020-06-10
+56,Stephanie Wright,(401) 428-1387,stephanie.wright@gmail.com,Woonsocket,2019-06-09
+57,Gary King,(401) 559-9346,gary.king@gmail.com,Woonsocket,2021-06-01
+58,David Hill,(401) 382-5349,david.hill@yahoo.com,Woonsocket,2022-07-12
+59,Angela Wright,(401) 646-9379,angela.wright@yahoo.com,Providence,2022-04-09
+60,Patricia Hall,(401) 201-9518,patricia.hall@gmail.com,Providence,2021-11-24
+61,Christine Young,(401) 886-4228,christine.young@gmail.com,N. Smithfield,2014-11-11
+62,Kenneth Murphy,(401) 327-5920,kenneth.murphy@gmail.com,Smithfield,2023-07-11
+63,Matthew Walker,(401) 767-3085,matthew.walker@yahoo.com,Woonsocket,2023-07-22
+64,Brian Campbell,(401) 830-5930,brian.campbell@gmail.com,Woonsocket,2013-05-10
+65,Richard Davis,(401) 821-6279,richard.davis@gmail.com,Smithfield,2020-11-07
+66,Laura Anderson,(401) 373-2389,laura.anderson@yahoo.com,N. Smithfield,2023-11-20
+67,Christopher Medeiros,(401) 440-6085,christopher.medeiros@yahoo.com,N. Smithfield,2016-03-01
+68,Patricia Russo,(401) 825-2193,patricia.russo@gmail.com,Providence,2023-10-07
+69,Kevin Walker,(401) 706-7547,kevin.walker@yahoo.com,Providence,2023-12-01
+70,Jeffrey Hernandez,(401) 309-7965,jeffrey.hernandez@yahoo.com,N. Smithfield,2021-08-02
+71,Paul Russo,(401) 667-3184,paul.russo@gmail.com,Woonsocket,2023-09-18
+72,Deborah Murphy,(401) 653-9270,deborah.murphy@gmail.com,N. Smithfield,2021-08-06
+73,Brian Nelson,(401) 660-5246,brian.nelson@gmail.com,Providence,2023-05-25
+74,Ronald Taylor,(401) 841-4919,ronald.taylor@yahoo.com,Providence,2014-12-10
+75,Thomas Esposito,(401) 527-9849,thomas.esposito@yahoo.com,Providence,2015-04-13
+76,Cynthia Lavoie,(401) 419-2052,cynthia.lavoie@gmail.com,N. Smithfield,2018-09-15
+77,Ruth Silva,(401) 630-7381,ruth.silva@gmail.com,Woonsocket,2022-12-01
+78,Rebecca Hill,(401) 789-7232,rebecca.hill@gmail.com,N. Smithfield,2018-05-25
+79,Carol Adams,(401) 751-9947,carol.adams@gmail.com,Providence,2016-08-08
+80,Charles Davis,(401) 229-7371,charles.davis@gmail.com,Providence,2023-07-24
+81,Karen Baker,(401) 330-9751,karen.baker@yahoo.com,Providence,2019-10-19
+82,Shirley Souza,(401) 858-8022,shirley.souza@yahoo.com,Woonsocket,2020-03-02
+83,Margaret Callahan,(401) 416-8449,margaret.callahan@gmail.com,Providence,2019-05-25
+84,Christine Baker,(401) 458-2341,christine.baker@gmail.com,Providence,2021-01-12
+85,Lisa Rodriguez,(401) 999-1659,lisa.rodriguez@gmail.com,Woonsocket,2016-04-27
+86,John Robinson,(401) 444-3068,john.robinson@gmail.com,Woonsocket,2014-10-07
+87,Mark Walker,(401) 985-7043,mark.walker@yahoo.com,Woonsocket,2022-12-23
+88,David King,(401) 518-2771,david.king@gmail.com,Woonsocket,2017-10-22
+89,Laura Callahan,(401) 932-4249,laura.callahan@yahoo.com,Providence,2023-04-04
+90,Cynthia King,(401) 900-2983,cynthia.king@gmail.com,Woonsocket,2022-01-12
+91,Sarah Davis,(401) 579-2129,sarah.davis@gmail.com,Smithfield,2018-01-28
+92,Ruth Green,(401) 308-8102,ruth.green@gmail.com,Providence,2023-08-23
+93,James Davis,(401) 951-9548,james.davis@gmail.com,Woonsocket,2017-10-26
+94,Laura Jackson,(401) 695-8616,laura.jackson@gmail.com,N. Smithfield,2022-05-11
+95,Rebecca Russo,(401) 485-8385,rebecca.russo@yahoo.com,Woonsocket,2020-10-20
+96,Shirley Callahan,(401) 229-9098,shirley.callahan@gmail.com,Providence,2015-08-07
+97,Dorothy Scott,(401) 548-5581,dorothy.scott@gmail.com,Woonsocket,2017-09-01
+98,Steven Gagnon,(401) 447-7658,steven.gagnon@gmail.com,Woonsocket,2016-12-16
+99,George Hall,(401) 658-1282,george.hall@yahoo.com,Providence,2016-07-23
+100,Thomas Sullivan,(401) 795-7046,thomas.sullivan@gmail.com,Smithfield,2021-06-14
+101,Brian Harris,(401) 560-8434,brian.harris@yahoo.com,Providence,2017-04-04
+102,Angela Gagnon,(401) 322-9779,angela.gagnon@gmail.com,Providence,2015-04-07
+103,Brian Anderson,(401) 941-9595,brian.anderson@gmail.com,Woonsocket,2014-04-10
+104,Lisa Donahue,(401) 509-1231,lisa.donahue@gmail.com,Woonsocket,2015-05-02
+105,Rachel Silva,(401) 499-3068,rachel.silva@gmail.com,Smithfield,2020-02-28
+106,Maria Martin,(401) 680-8843,maria.martin@gmail.com,Woonsocket,2015-01-09
+107,Christine Nelson,(401) 316-2070,christine.nelson@gmail.com,Providence,2014-10-21
+108,Joshua Silva,(401) 352-5978,joshua.silva@yahoo.com,Woonsocket,2016-02-18
+109,Melissa Johnson,(401) 810-4697,melissa.johnson@gmail.com,Smithfield,2019-08-15
+110,Joseph Nelson,(401) 639-6003,joseph.nelson@gmail.com,Smithfield,2013-10-24
+111,Barbara Hernandez,(401) 840-4457,barbara.hernandez@yahoo.com,Woonsocket,2014-03-08
+112,William Harris,(401) 360-1043,william.harris@gmail.com,Woonsocket,2022-08-10
+113,Patricia Petrone,(401) 923-5632,patricia.petrone@gmail.com,Woonsocket,2020-02-22
+114,Lisa Marchetti,(401) 803-4241,lisa.marchetti@gmail.com,Smithfield,2021-04-21
+115,James Mitchell,(401) 345-2169,james.mitchell@yahoo.com,Woonsocket,2017-10-24
+116,Stephanie Martin,(401) 649-3037,stephanie.martin@gmail.com,Woonsocket,2017-12-13
+117,Christine Esposito,(401) 752-9090,christine.esposito@gmail.com,Providence,2022-01-14
+118,Brian Murphy,(401) 456-1423,brian.murphy@yahoo.com,Smithfield,2023-10-19
+119,Christine Souza,(401) 888-5415,christine.souza@gmail.com,N. Smithfield,2015-08-17
+120,George Miller,(401) 385-8141,george.miller@gmail.com,Woonsocket,2020-02-16
+121,Dorothy Johnson,(401) 528-2713,dorothy.johnson@gmail.com,Providence,2018-07-23
+122,Donald Conti,(401) 610-1601,donald.conti@gmail.com,Smithfield,2018-05-11
+123,Matthew Nelson,(401) 201-9889,matthew.nelson@gmail.com,Smithfield,2013-04-17
+124,Daniel Robinson,(401) 710-8242,daniel.robinson@gmail.com,N. Smithfield,2016-05-18
+125,Susan Conti,(401) 915-8941,susan.conti@yahoo.com,Providence,2023-10-26
+126,Thomas Hall,(401) 518-1224,thomas.hall@gmail.com,Woonsocket,2014-04-27
+127,Laura Bouchard,(401) 320-3522,laura.bouchard@gmail.com,Providence,2017-09-23
+128,Charles Johnson,(401) 683-4993,charles.johnson@gmail.com,Providence,2015-07-07
+129,Laura Young,(401) 271-5526,laura.young@gmail.com,Woonsocket,2019-06-26
+130,Laura Esposito,(401) 489-5891,laura.esposito@gmail.com,Woonsocket,2022-11-16
+131,Jason Lavoie,(401) 751-8935,jason.lavoie@gmail.com,Providence,2021-09-13
+132,Mark Murphy,(401) 914-4912,mark.murphy@gmail.com,Woonsocket,2016-07-02
+133,Ashley Young,(401) 922-7246,ashley.young@gmail.com,Providence,2023-11-05
+134,Donald Costa,(401) 714-6439,donald.costa@gmail.com,Woonsocket,2020-02-17
+135,Laura Thompson,(401) 939-3361,laura.thompson@gmail.com,Woonsocket,2023-03-03
+136,Michelle Wright,(401) 546-7512,michelle.wright@gmail.com,Woonsocket,2018-11-28
+137,Sarah Callahan,(401) 841-8994,sarah.callahan@gmail.com,Providence,2013-10-03
+138,Thomas Clark,(401) 494-4727,thomas.clark@gmail.com,N. Smithfield,2019-02-25
+139,Jessica Hall,(401) 654-3725,jessica.hall@gmail.com,Woonsocket,2013-01-11
+140,Amanda Silva,(401) 567-7141,amanda.silva@gmail.com,Woonsocket,2016-09-14
+141,Kimberly Lee,(401) 374-3868,kimberly.lee@yahoo.com,Woonsocket,2019-10-22
+142,Thomas Wilson,(401) 346-4804,thomas.wilson@gmail.com,Smithfield,2017-08-09
+143,Shirley Ferreira,(401) 494-9955,shirley.ferreira@yahoo.com,Providence,2020-06-19
+144,Joseph Clark,(401) 906-5097,joseph.clark@gmail.com,Providence,2017-04-13
+145,Rebecca Anderson,(401) 442-7248,rebecca.anderson@gmail.com,Woonsocket,2022-05-23
+146,Sandra Souza,(401) 605-5497,sandra.souza@yahoo.com,Smithfield,2023-12-02
+147,Brian Wilson,(401) 994-4770,brian.wilson@gmail.com,Woonsocket,2018-04-21
+148,Nancy Robinson,(401) 894-3240,nancy.robinson@gmail.com,Woonsocket,2023-11-02
+149,Joseph Wright,(401) 234-6977,joseph.wright@gmail.com,Providence,2014-05-11
+150,Brian Johnson,(401) 405-3165,brian.johnson@gmail.com,Woonsocket,2018-09-17
+151,Timothy Tremblay,(401) 693-5835,timothy.tremblay@gmail.com,Woonsocket,2018-02-15
+152,Gary Santos,(401) 972-4696,gary.santos@gmail.com,Woonsocket,2023-07-28
+153,Edward Harris,(401) 292-7464,edward.harris@yahoo.com,Providence,2021-02-15
+154,Daniel Lee,(401) 888-5295,daniel.lee@gmail.com,N. Smithfield,2023-06-04
+155,Joshua Petrone,(401) 225-6374,joshua.petrone@gmail.com,Providence,2016-11-03
+156,Jessica Green,(401) 917-5951,jessica.green@gmail.com,Providence,2014-03-02
+157,Christine Costa,(401) 704-2902,christine.costa@yahoo.com,Woonsocket,2021-03-13
+158,Mark Donahue,(401) 960-9850,mark.donahue@gmail.com,N. Smithfield,2015-07-21
+159,Barbara Baker,(401) 830-7686,barbara.baker@gmail.com,Providence,2017-01-23
+160,Daniel DiMaggio,(401) 655-4868,daniel.dimaggio@gmail.com,Providence,2014-11-12
+161,Sarah Campbell,(401) 567-1992,sarah.campbell@gmail.com,Smithfield,2016-02-28
+162,Stephanie Thompson,(401) 878-4475,stephanie.thompson@gmail.com,Woonsocket,2022-01-02
+163,Amanda O'Brien,(401) 328-4362,amanda.obrien@yahoo.com,Woonsocket,2021-04-19
+164,Richard Green,(401) 536-3417,richard.green@gmail.com,Woonsocket,2022-01-09
+165,Rebecca Lavoie,(401) 753-5106,rebecca.lavoie@gmail.com,Woonsocket,2014-11-28
+166,John Pelletier,(401) 566-4898,john.pelletier@gmail.com,Woonsocket,2013-03-09
+167,Michael Pelletier,(401) 631-9619,michael.pelletier@yahoo.com,N. Smithfield,2014-08-15
+168,Ronald Donahue,(401) 807-2786,ronald.donahue@gmail.com,Smithfield,2016-10-02
+169,Laura Nelson,(401) 733-5941,laura.nelson@gmail.com,Smithfield,2013-01-16
+170,Rebecca Williams,(401) 902-2768,rebecca.williams@gmail.com,Providence,2020-02-03
+171,Ashley Martinez,(401) 267-3067,ashley.martinez@yahoo.com,Woonsocket,2023-10-18
+172,Kevin Murphy,(401) 811-9692,kevin.murphy@yahoo.com,Providence,2021-10-14
+173,Barbara Wright,(401) 317-4522,barbara.wright@gmail.com,N. Smithfield,2016-07-11
+174,Matthew Johnson,(401) 297-6120,matthew.johnson@gmail.com,N. Smithfield,2023-05-12
+175,Gary Lavoie,(401) 685-2099,gary.lavoie@yahoo.com,N. Smithfield,2014-02-14
+176,Barbara Young,(401) 581-3131,barbara.young@gmail.com,N. Smithfield,2022-09-18
+177,Christopher Lewis,(401) 620-6793,christopher.lewis@gmail.com,Woonsocket,2019-12-02
+178,Gary Conti,(401) 519-6761,gary.conti@yahoo.com,Smithfield,2021-04-05
+179,Shirley Anderson,(401) 310-6736,shirley.anderson@gmail.com,Woonsocket,2018-02-25
+180,Charles Martin,(401) 639-1430,charles.martin@gmail.com,Woonsocket,2023-12-09
+181,John Belanger,(401) 919-6062,john.belanger@gmail.com,Woonsocket,2018-01-06
+182,Kimberly Lewis,(401) 271-3324,kimberly.lewis@gmail.com,Providence,2013-02-24
+183,Steven DiMaggio,(401) 629-8432,steven.dimaggio@gmail.com,Providence,2018-05-24
+184,Ashley King,(401) 810-2391,ashley.king@gmail.com,Smithfield,2015-03-25
+185,Kenneth Silva,(401) 283-5458,kenneth.silva@gmail.com,N. Smithfield,2019-08-20
+186,Sharon Johnson,(401) 420-9394,sharon.johnson@yahoo.com,Woonsocket,2019-02-10
+187,Joshua Lee,(401) 698-9633,joshua.lee@gmail.com,Smithfield,2013-04-13
+188,Deborah Silva,(401) 409-5938,deborah.silva@gmail.com,Woonsocket,2015-05-10
+189,Ashley Bouchard,(401) 709-8055,ashley.bouchard@yahoo.com,Woonsocket,2019-09-23
+190,Lisa Moore,(401) 884-6802,lisa.moore@yahoo.com,Smithfield,2013-07-01
+191,Mark Mitchell,(401) 520-8033,mark.mitchell@gmail.com,Woonsocket,2023-07-10
+192,David Williams,(401) 532-3815,david.williams@gmail.com,Woonsocket,2022-08-27
+193,Cynthia Mitchell,(401) 290-8155,cynthia.mitchell@gmail.com,Providence,2016-07-19
+194,Matthew Taylor,(401) 605-6083,matthew.taylor@gmail.com,Woonsocket,2016-06-25
+195,Karen Santos,(401) 848-2868,karen.santos@gmail.com,Smithfield,2016-06-12
+196,Angela Green,(401) 351-4871,angela.green@yahoo.com,Smithfield,2017-04-06
+197,Deborah Lavoie,(401) 977-2234,deborah.lavoie@yahoo.com,N. Smithfield,2023-08-15
+198,Melissa Martin,(401) 793-8354,melissa.martin@gmail.com,N. Smithfield,2022-11-21
+199,Jason Clark,(401) 354-8205,jason.clark@yahoo.com,Providence,2020-11-10
+200,Amanda Esposito,(401) 257-6766,amanda.esposito@gmail.com,Smithfield,2017-08-15
+201,Patricia Silva,(401) 493-2257,patricia.silva@gmail.com,Providence,2014-10-20
+202,Mark Garcia,(401) 956-1672,mark.garcia@gmail.com,Smithfield,2022-11-07
+203,Michelle Moore,(401) 263-8381,michelle.moore@yahoo.com,Woonsocket,2018-12-03
+204,Laura Rodriguez,(401) 240-5059,laura.rodriguez@gmail.com,Woonsocket,2020-09-17
+205,Kenneth Tremblay,(401) 581-5634,kenneth.tremblay@gmail.com,Providence,2018-11-20
+206,Michael Wright,(401) 862-6482,michael.wright@yahoo.com,Smithfield,2014-09-22
+207,Carol Conti,(401) 941-3463,carol.conti@gmail.com,Woonsocket,2022-11-05
+208,Laura McCarthy,(401) 871-7421,laura.mccarthy@yahoo.com,Woonsocket,2014-05-18
+209,Carol Rodriguez,(401) 330-9624,carol.rodriguez@yahoo.com,Providence,2023-07-17
+210,Daniel Souza,(401) 516-3953,daniel.souza@gmail.com,Providence,2018-08-07
+211,Lisa Pelletier,(401) 279-5846,lisa.pelletier@gmail.com,Woonsocket,2014-09-25
+212,Sarah Baker,(401) 739-1618,sarah.baker@gmail.com,N. Smithfield,2022-03-20
+213,Carol Lavoie,(401) 385-3712,carol.lavoie@gmail.com,Woonsocket,2013-07-12
+214,Joshua Allen,(401) 654-5668,joshua.allen@gmail.com,Woonsocket,2020-04-18
+215,Gary Scott,(401) 398-7026,gary.scott@gmail.com,Providence,2022-08-15
+216,Ronald Conti,(401) 591-9239,ronald.conti@gmail.com,N. Smithfield,2015-04-26
+217,Deborah Pelletier,(401) 253-8873,deborah.pelletier@gmail.com,Woonsocket,2021-02-23
+218,Rebecca Taylor,(401) 491-2374,rebecca.taylor@gmail.com,Woonsocket,2017-08-17
+219,James Baker,(401) 293-4637,james.baker@gmail.com,Providence,2018-01-14
+220,Michael Williams,(401) 582-4862,michael.williams@gmail.com,Providence,2014-06-08
+221,John Murphy,(401) 931-6493,john.murphy@gmail.com,Woonsocket,2015-01-10
+222,Laura Baker,(401) 912-3273,laura.baker@gmail.com,Providence,2020-08-20
+223,Maria Campbell,(401) 219-5193,maria.campbell@yahoo.com,Woonsocket,2015-09-24
+224,Deborah Taylor,(401) 313-5720,deborah.taylor@yahoo.com,Providence,2014-01-08
+225,Ruth Clark,(401) 668-2029,ruth.clark@yahoo.com,Smithfield,2020-10-18
+226,John Clark,(401) 788-4963,john.clark@gmail.com,Smithfield,2017-07-01
+227,Kenneth McCarthy,(401) 784-7825,kenneth.mccarthy@yahoo.com,Woonsocket,2023-02-17
+228,Rachel Donahue,(401) 738-9914,rachel.donahue@gmail.com,Woonsocket,2021-09-01
+229,Carol Nelson,(401) 244-7338,carol.nelson@gmail.com,Providence,2017-12-01
+230,Dorothy Wright,(401) 553-4950,dorothy.wright@gmail.com,Woonsocket,2023-02-25
+231,Melissa O'Brien,(401) 245-6772,melissa.obrien@gmail.com,Woonsocket,2023-03-27
+232,Ronald Lee,(401) 912-8840,ronald.lee@gmail.com,Providence,2015-02-23
+233,Ronald Thompson,(401) 500-4302,ronald.thompson@yahoo.com,Woonsocket,2016-01-11
+234,Ryan Sullivan,(401) 607-9897,ryan.sullivan@gmail.com,Smithfield,2013-11-07
+235,Sandra McCarthy,(401) 248-6438,sandra.mccarthy@yahoo.com,N. Smithfield,2018-07-13
+236,Brian Miller,(401) 547-4060,brian.miller@gmail.com,Providence,2020-06-26
+237,Steven Esposito,(401) 944-7955,steven.esposito@yahoo.com,Woonsocket,2022-03-18
+238,Sandra Murphy,(401) 281-6372,sandra.murphy@gmail.com,Woonsocket,2017-08-20
+239,Kevin Davis,(401) 906-8272,kevin.davis@gmail.com,Woonsocket,2013-12-28
+240,Kenneth Davis,(401) 854-1939,kenneth.davis@yahoo.com,Woonsocket,2023-07-12
+241,Laura Scott,(401) 895-3621,laura.scott@gmail.com,N. Smithfield,2015-10-22
+242,Amanda Miller,(401) 329-2101,amanda.miller@yahoo.com,Woonsocket,2023-06-12
+243,Carol Martin,(401) 819-3513,carol.martin@gmail.com,Woonsocket,2018-06-15
+244,Melissa Santos,(401) 340-9674,melissa.santos@gmail.com,Smithfield,2018-11-09
+245,Thomas Bouchard,(401) 953-4048,thomas.bouchard@gmail.com,Woonsocket,2019-09-04
+246,Margaret King,(401) 920-8311,margaret.king@yahoo.com,Woonsocket,2022-05-23
+247,Laura Wilson,(401) 325-3223,laura.wilson@gmail.com,Woonsocket,2020-03-23
+248,Sharon Medeiros,(401) 527-6692,sharon.medeiros@gmail.com,N. Smithfield,2021-09-10
+249,Jeffrey Sullivan,(401) 928-3852,jeffrey.sullivan@gmail.com,Woonsocket,2021-04-04
+250,Nancy Wright,(401) 442-9094,nancy.wright@yahoo.com,Woonsocket,2021-10-12
+251,Mark Scott,(401) 332-2412,mark.scott@yahoo.com,Smithfield,2019-12-24
+252,Michelle Taylor,(401) 987-7708,michelle.taylor@gmail.com,Providence,2014-03-11
+253,George Santos,(401) 677-9476,george.santos@gmail.com,Providence,2021-11-19
+254,William King,(401) 643-9238,william.king@gmail.com,Woonsocket,2013-02-17
+255,James Sullivan,(401) 365-6286,james.sullivan@gmail.com,Woonsocket,2016-06-17
+256,Jeffrey Conti,(401) 456-4216,jeffrey.conti@gmail.com,Woonsocket,2021-05-05
+257,Jessica Sullivan,(401) 746-2530,jessica.sullivan@gmail.com,Smithfield,2015-10-19
+258,James Tremblay,(401) 839-6531,james.tremblay@gmail.com,Smithfield,2022-01-27
+259,Jason Souza,(401) 246-5336,jason.souza@gmail.com,Woonsocket,2022-07-20
+260,Jessica Souza,(401) 842-9938,jessica.souza@yahoo.com,Providence,2017-08-08
+261,Edward Scott,(401) 615-5873,edward.scott@gmail.com,N. Smithfield,2013-03-15
+262,Ruth Anderson,(401) 408-6573,ruth.anderson@gmail.com,Providence,2018-12-11
+263,Angela Nelson,(401) 608-3142,angela.nelson@gmail.com,Providence,2021-09-04
+264,Ashley Russo,(401) 325-5382,ashley.russo@gmail.com,Providence,2015-02-02
+265,Sandra Callahan,(401) 628-5067,sandra.callahan@gmail.com,Smithfield,2015-06-19
+266,Angela Murphy,(401) 981-3610,angela.murphy@gmail.com,Woonsocket,2021-08-16
+267,Sharon Sullivan,(401) 223-2475,sharon.sullivan@gmail.com,Providence,2021-08-08
+268,Richard Garcia,(401) 249-1828,richard.garcia@yahoo.com,Providence,2022-11-22
+269,Michelle Conti,(401) 208-2761,michelle.conti@gmail.com,Smithfield,2017-12-12
+270,Melissa Williams,(401) 246-7563,melissa.williams@yahoo.com,Providence,2021-04-12
+271,Paul Conti,(401) 595-9261,paul.conti@gmail.com,Woonsocket,2021-05-27
+272,Kenneth Lee,(401) 321-3108,kenneth.lee@gmail.com,Smithfield,2019-06-26
+273,Christopher Harris,(401) 973-3363,christopher.harris@yahoo.com,Providence,2021-07-17
+274,Patricia Costa,(401) 340-6456,patricia.costa@gmail.com,Woonsocket,2021-08-05
+275,Deborah Campbell,(401) 343-6373,deborah.campbell@gmail.com,Smithfield,2018-03-13
+276,Kenneth Young,(401) 807-6511,kenneth.young@gmail.com,Woonsocket,2021-09-16
+277,Kevin Martin,(401) 686-1272,kevin.martin@gmail.com,Woonsocket,2023-02-14
+278,Andrew Sullivan,(401) 904-1436,andrew.sullivan@gmail.com,N. Smithfield,2017-11-26
+279,Rachel King,(401) 791-4728,rachel.king@gmail.com,Smithfield,2022-08-06
+280,Steven Clark,(401) 834-7229,steven.clark@yahoo.com,N. Smithfield,2023-04-02
+281,Kimberly Walker,(401) 395-1310,kimberly.walker@gmail.com,Woonsocket,2019-03-14
+282,Cynthia DiMaggio,(401) 713-8726,cynthia.dimaggio@gmail.com,Providence,2013-12-05
+283,Paul Murphy,(401) 689-9609,paul.murphy@gmail.com,Smithfield,2015-08-18
+284,Christopher Jackson,(401) 892-5331,christopher.jackson@gmail.com,Providence,2016-04-09
+285,Paul Sullivan,(401) 504-5735,paul.sullivan@gmail.com,Woonsocket,2020-06-16
+286,Dorothy Harris,(401) 480-5715,dorothy.harris@yahoo.com,N. Smithfield,2023-09-13
+287,Jeffrey Williams,(401) 991-3399,jeffrey.williams@yahoo.com,Providence,2017-12-03
+288,Dorothy Miller,(401) 462-8849,dorothy.miller@yahoo.com,Smithfield,2021-05-18
+289,Cynthia Esposito,(401) 311-4920,cynthia.esposito@yahoo.com,Woonsocket,2023-09-08
+290,Jessica Petrone,(401) 302-7771,jessica.petrone@gmail.com,Woonsocket,2020-02-22
+291,Ronald Pelletier,(401) 763-3587,ronald.pelletier@gmail.com,Woonsocket,2020-08-21
+292,Nancy Hernandez,(401) 528-5676,nancy.hernandez@gmail.com,Woonsocket,2014-11-19
+293,Lisa Jackson,(401) 940-1611,lisa.jackson@gmail.com,N. Smithfield,2015-07-27
+294,William Mitchell,(401) 606-9116,william.mitchell@yahoo.com,Woonsocket,2017-01-01
+295,Joseph Martin,(401) 309-6489,joseph.martin@yahoo.com,Smithfield,2023-09-17
+296,Donald Hill,(401) 716-8668,donald.hill@yahoo.com,Woonsocket,2014-06-06
+297,Angela Thompson,(401) 463-4050,angela.thompson@yahoo.com,Smithfield,2018-05-19
+298,Joshua Hernandez,(401) 379-7643,joshua.hernandez@gmail.com,Woonsocket,2021-06-03
+299,Matthew Lewis,(401) 389-3303,matthew.lewis@gmail.com,Woonsocket,2016-01-09
+300,Carol Russo,(401) 971-5374,carol.russo@gmail.com,Providence,2017-10-24
